@@ -28,20 +28,7 @@ body:
       description: Overordnet funksjonell beskrivelse av hvordan det skal fungere   
     validations:
       required: true
-  - type: textarea
-    id: epics
-    attributes:
-      label: Gjennomføring
-      description: Task lists for Avhengigheter og Oppgaver. Disse kan slettes og legges til på et senere tidspunkt.
-      value: |
-        ### Avhengigheter
-        - [ ] Draft avhengighet
-        
-        ### Oppgaver
-        - [ ] Draft epos
-    validations:
-      required: false
   - type: markdown
     attributes:
       value: |
-        * Se [dokumentasjon for task lists](https://github.com/digdir/roadmap?tab=readme-ov-file#tasklists)
+        * Epos skal også legges inn som child av dette issuet. Avhengigheter merkes som "Blocked by" eller "Blocking". Relaterte oppgaver merkes med "Relates to"
