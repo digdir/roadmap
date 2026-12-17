@@ -76,12 +76,12 @@ Uavhengig av hvilken layout som benyttes, så kan du alltid se på den enkelte l
 
 For at veikart skal kunne gi de ønskede effektene så **skal** koblinger mot epos i underliggende backlogs legges inn.
 
-Hvert element i roadmap skal inneholde en liste som lenker ned mot ett eller flere epos i produktbacklog.  
+Hvert element i roadmap skal være satt opp som parent mot ett eller flere epos i produktbacklog.
 Når alle lenkede epos er lukket så kan roadmap-elementet også lukkes.
 
-Se [eksempel](https://github.com/orgs/digdir/projects/8/views/2?pane=issue&itemId=24019705) fra roadmap for Altinn Studio:
+For dokumenterte avhengigheter som da betyr at elementer må løses i en rekkefølge skal disse merkes med "Mark as blocked by" eller "Mark as blocking". Relasjoner til elementer som kan være relevante markeres ved å benytte "Add relates to".
 
-![image](https://github.com/digdir/roadmap/assets/6088624/a1e61139-5d6f-4056-8c6f-be13956677a9)
+<img width="187" height="127" alt="image" src="https://github.com/user-attachments/assets/0e02bd6d-7e22-47cd-a68b-84035919f808" />
 
 ### Labels
 Hvert produkt har sin egen label, og hvert element i roadmap skal ha kun ha en produktlabel.  
